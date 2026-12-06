@@ -49,12 +49,12 @@
     "status": "down",
     "uptime": "99.32%",
     "uptimeDay": "3.57%",
-    "uptimeWeek": "8.26%",
-    "uptimeMonth": "48.50%",
-    "uptimeYear": "95.71%",
+    "uptimeWeek": "8.18%",
+    "uptimeMonth": "48.41%",
+    "uptimeYear": "95.70%",
     "time": 248,
     "timeDay": 247,
-    "timeWeek": 215,
+    "timeWeek": 214,
     "timeMonth": 218,
     "timeYear": 241,
     "dailyMinutesDown": {
@@ -75,7 +75,8 @@
       "2026-12-02": 1403,
       "2026-12-03": 1421,
       "2026-12-04": 1425,
-      "2026-12-05": 1351
+      "2026-12-05": 1389,
+      "2026-12-06": 0
     }
   }
 ]
