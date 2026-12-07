@@ -6,10 +6,10 @@
     "slug": "reddify-for-reddit",
     "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.97%",
+    "uptimeDay": "96.33%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "99.88%",
+    "uptimeYear": "99.96%",
     "time": 236,
     "timeDay": 164,
     "timeWeek": 171,
@@ -18,7 +18,7 @@
     "dailyMinutesDown": {
       "2026-01-03": 116,
       "2026-01-02": 35,
-      "2026-12-07": 5
+      "2026-12-07": 53
     }
   },
   {
@@ -26,21 +26,21 @@
     "url": "https://hn.premii.com",
     "icon": "https://icons.duckduckgo.com/ip3/hn.premii.com.ico",
     "slug": "hacker-news-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
+    "uptimeDay": "96.67%",
+    "uptimeWeek": "99.52%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.96%",
     "time": 228,
-    "timeDay": 231,
-    "timeWeek": 189,
+    "timeDay": 203,
+    "timeWeek": 187,
     "timeMonth": 191,
     "timeYear": 222,
     "dailyMinutesDown": {
       "2026-01-03": 116,
       "2026-01-02": 35,
-      "2026-12-07": 0
+      "2026-12-07": 48
     }
   },
   {
@@ -50,12 +50,12 @@
     "slug": "secret-site",
     "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "3.81%",
+    "uptimeDay": "2.39%",
     "uptimeWeek": "2.72%",
-    "uptimeMonth": "46.72%",
-    "uptimeYear": "95.56%",
+    "uptimeMonth": "46.61%",
+    "uptimeYear": "95.55%",
     "time": 248,
-    "timeDay": 247,
+    "timeDay": 218,
     "timeWeek": 218,
     "timeMonth": 220,
     "timeYear": 241,
@@ -78,7 +78,7 @@
       "2026-12-04": 1425,
       "2026-12-05": 1389,
       "2026-12-06": 1363,
-      "2026-12-07": 321
+      "2026-12-07": 369
     }
   }
 ]
