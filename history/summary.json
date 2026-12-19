@@ -48,16 +48,16 @@
     "url": "$SECRET_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "secret-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "15.78%",
+    "uptimeDay": "15.79%",
     "uptimeWeek": "13.26%",
-    "uptimeMonth": "68.95%",
+    "uptimeMonth": "68.92%",
     "uptimeYear": "97.41%",
     "time": 246,
-    "timeDay": 200,
-    "timeWeek": 232,
-    "timeMonth": 223,
+    "timeDay": 206,
+    "timeWeek": 233,
+    "timeMonth": 224,
     "timeYear": 238,
     "dailyMinutesDown": {
       "2026-12-08": 468,
@@ -71,7 +71,7 @@
       "2026-12-16": 1276,
       "2026-12-17": 1151,
       "2026-12-18": 1189,
-      "2026-12-19": 172
+      "2026-12-19": 189
     }
   }
 ]
