@@ -50,12 +50,12 @@
     "slug": "secret-site",
     "status": "down",
     "uptime": "99.79%",
-    "uptimeDay": "18.52%",
-    "uptimeWeek": "30.81%",
-    "uptimeMonth": "84.08%",
+    "uptimeDay": "17.02%",
+    "uptimeWeek": "30.41%",
+    "uptimeMonth": "83.99%",
     "uptimeYear": "98.67%",
     "time": 246,
-    "timeDay": 249,
+    "timeDay": 255,
     "timeWeek": 233,
     "timeMonth": 225,
     "timeYear": 238,
@@ -65,7 +65,8 @@
       "2026-12-18": 1189,
       "2026-12-19": 1136,
       "2026-12-20": 1142,
-      "2026-12-21": 1157
+      "2026-12-21": 1197,
+      "2026-12-22": 0
     }
   }
 ]
