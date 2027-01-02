@@ -17,7 +17,6 @@
     "timeYear": 219,
     "dailyMinutesDown": {
       "2026-01-03": 116,
-      "2026-01-02": 35,
       "2026-12-07": 53
     }
   },
@@ -39,7 +38,6 @@
     "timeYear": 220,
     "dailyMinutesDown": {
       "2026-01-03": 116,
-      "2026-01-02": 35,
       "2026-12-07": 48
     }
   },
@@ -50,13 +48,13 @@
     "slug": "secret-site",
     "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "21.28%",
-    "uptimeWeek": "28.17%",
-    "uptimeMonth": "83.47%",
+    "uptimeDay": "20.81%",
+    "uptimeWeek": "28.03%",
+    "uptimeMonth": "83.44%",
     "uptimeYear": "98.62%",
     "time": 243,
-    "timeDay": 222,
-    "timeWeek": 242,
+    "timeDay": 223,
+    "timeWeek": 241,
     "timeMonth": 230,
     "timeYear": 236,
     "dailyMinutesDown": {
@@ -66,7 +64,8 @@
       "2026-12-29": 1205,
       "2026-12-30": 1116,
       "2026-12-31": 1237,
-      "2027-01-01": 1127
+      "2027-01-01": 1141,
+      "2027-01-02": 0
     }
   }
 ]
